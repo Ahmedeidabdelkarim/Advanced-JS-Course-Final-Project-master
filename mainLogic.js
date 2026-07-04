@@ -255,7 +255,7 @@ function logout()
     localStorage.removeItem("user")
     showAlert("Logged out successfully")
     setupUI()
-    window.location = "home.html"
+    window.location = "index.html"
 }
 
 
